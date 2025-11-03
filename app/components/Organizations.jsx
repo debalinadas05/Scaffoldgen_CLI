@@ -49,15 +49,12 @@ export default function Organizations() {
     boxShadow: "inset -150px 0 80px -40px #371D0F",
   };
 
-  // Custom class for organization box hover effect (kept the same great pop)
   const organizationBoxHoverClass =
     "transition-all duration-300 ease-in-out hover:scale-[1.03] hover:shadow-2xl hover:border-white/50 border border-transparent";
 
-  // Custom class for FAQ box hover effect
   const faqBoxHoverClass =
     "hover:shadow-lg hover:border-[#696969] transition-all duration-300 ease-in-out hover:scale-[1.01]";
 
-  // NEW: Title pop-up class
   const titlePopUpClass =
     "transition-all duration-300 hover:text-white hover:scale-105 cursor-default inline-block";
 
@@ -78,9 +75,7 @@ export default function Organizations() {
   return (
     <div className="min-h-screen bg-black px-6 py-16">
       <div className="max-w-6xl mx-auto">
-        {/* Organizations Section */}
         <div className="text-center mb-16 mt-[-70]">
-          {/* UPDATED: Organization Title Pop-Up Effect */}
           <motion.h2
           initial={{ scale: 0 }}
         whileInView={{ scale: 1 }}
@@ -96,20 +91,17 @@ export default function Organizations() {
         whileInView={{ scale: 1 }}
         transition={{ duration: 0.8, type: "spring", stiffness: 100, delay: 0.3 }}
          className="flex justify-center">
-            {/* Resourcio Community Box Hover Effect (Pop Up) */}
             <div
               className={`rounded-lg p-8 w-64 text-center ${organizationBoxHoverClass}`}
               style={boxStyle}
             >
               <div className="w-12 h-12 rounded-lg border-2 border-white/30 flex items-center justify-center mx-auto mb-4 overflow-hidden">
-                {/* --- REPLACED SVG WITH IMAGE 2 --- */}
                 <img
                   // FIX: Changed .png to .jpg to match the uploaded filename (Resourcio.jpg)
                   src="/Resourcio.jpg"
                   alt="Resourcio Community Logo"
                   className="w-full h-full object-cover"
                 />
-                {/* ---------------------------------- */}
               </div>
 
               <motion.p
@@ -122,12 +114,10 @@ export default function Organizations() {
           </motion.div>
         </div>
 
-        {/* FAQ Section */}
         <motion.div
         initial={{ scale: 0 }}
         whileInView={{ scale: 1 }}
         transition={{ duration: 0.8, type: "spring", stiffness: 100, delay: 0.8 }} className="text-center mb-12">
-          {/* UPDATED: FAQ Title Pop-Up Effect */}
           <h2
             className={`text-[#D6D2CD] text-4xl font-bold ${titlePopUpClass}`}
           >
@@ -135,7 +125,6 @@ export default function Organizations() {
           </h2>
         </motion.div>
 
-        {/* FAQ Grid */}
         <motion.div
         initial={{ scale: 0 }}
         whileInView={{ scale: 1 }}

@@ -12,7 +12,7 @@ const contributors = [
   {
     name: "Sunu Das",
     role: "Contributor",
-    img: "/sunu.jpg",
+    img: "/Sunu.jpg",
   },
   {
     name: "Rishika Das",
@@ -61,7 +61,6 @@ export default function ContributorsSection() {
                 transition={{ duration: 0.6, delay: 0.3 }}
                 className="p-6 h-64 flex flex-col items-center justify-between"
               >
-                {/* Avatar with image */}
                 <motion.div
                   initial={{ y: -20, opacity: 0 }}
                   whileInView={{ y: 0, opacity: 1 }}
@@ -79,7 +78,7 @@ export default function ContributorsSection() {
                         e.target.nextElementSibling.style.display = "block";
                       }}
                     />
-                    {/* Fallback User icon */}
+
                     <svg
                       className="w-14 h-14 text-gray-400 hidden"
                       fill="none"
@@ -95,7 +94,6 @@ export default function ContributorsSection() {
                     </svg>
                   </div>
 
-                  {/* Small icon badge */}
                   <div className="absolute -top-2 -right-2 w-8 h-8 bg-gray-800 rounded-lg flex items-center justify-center border border-gray-600">
                     <svg
                       className="w-4 h-4 text-gray-400"
@@ -113,7 +111,6 @@ export default function ContributorsSection() {
                   </div>
                 </motion.div>
 
-                {/* Name and role */}
                 <div className="text-center">
                   <h3 className="text-lg font-semibold text-white mb-1">
                     {contributor.name}
@@ -122,7 +119,6 @@ export default function ContributorsSection() {
                 </div>
               </motion.div>
 
-              {/* Hover overlay effect */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </motion.div>
           ))}

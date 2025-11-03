@@ -5,10 +5,8 @@ import { motion } from "motion/react";
 export default function Home() {
   return (
     <main className="relative flex flex-col items-center bg-black text-center text-white pt-24 pb-[150px]">
-      {/* Optional orange glow at top */}
       <div className="absolute top-0 w-[400px] h-[200px] bg-[#FA6C25] opacity-20 blur-[150px] rounded-full"></div>
 
-      {/* Title */}
       <motion.h1
         initial={{ scale: 0 }}
         whileInView={{ scale: 1 }}
@@ -22,7 +20,6 @@ export default function Home() {
         ScaffoldGen
       </motion.h1>
 
-      {/* Subtitle */}
       <motion.p
         initial={{ y: -20, opacity: 0 }}
         whileInView={{ y: 0, opacity: 1 }}
@@ -37,10 +34,7 @@ export default function Home() {
         streamline your workflow and boost your productivity
       </motion.p>
 
-      {/* Buttons - SMOOTH HOVER EFFECT APPLIED */}
-      {/* Buttons - SMOOTH HOVER EFFECT APPLIED */}
       <div className="flex flex-col sm:flex-row gap-6 sm:gap-9 cursor-pointer **relative z-20**">
-        {/* Linux Button - Smooth Pop-up */}
         <motion.button
           initial={{ y: 30, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
@@ -54,7 +48,6 @@ export default function Home() {
           Download for Linux
         </motion.button>
 
-        {/* Windows Button - Smooth Pop-up */}
         <motion.button
           initial={{ y: 30, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
@@ -68,16 +61,13 @@ export default function Home() {
           Download for Windows
         </motion.button>
       </div>
-      {/* ===== Arc Container with About Section ===== */}
-      {/* FIX: Increased mt-[140px] margin to push the entire block down below the buttons. */}
-      {/* The arch's top edge now sits roughly where the buttons are. */}
+
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.9 }}
         className="relative mt-[180px] w-full h-auto"
       >
-        {/* Arc Glow Effect - POSITIONED TO START HERE */}
         <div className="absolute bottom-0 left-0 right-0 flex items-end justify-center w-full h-[600px]">
           <div className="absolute bottom-0 w-[900px] h-[450px] rounded-[50%] bg-gradient-to-r from-[#FA6C25] via-[#ffd08a] to-[#FA6C25] blur-[180px] opacity-70"></div>
           <div className="absolute bottom-0 w-[900px] h-[500px] rounded-[50%] border-t-[12px] border-[#c5660e] shadow-[0_0_60px_20px_#fa6c25b2]"></div>
@@ -85,14 +75,11 @@ export default function Home() {
           <div className="absolute bottom-0 w-[1100px] h-[500px] rounded-[50%] bg-gradient-to-r from-[#FA6C25]/40 via-[#FA6C25]/20 to-[#FA6C25]/40 blur-[200px] opacity-60"></div>
         </div>
 
-        {/* Small backlight behind card */}
         <div className="absolute hidden lg:block left-1/2 transform -translate-x-1/2 translate-x-[360px] top-[140px] lg:top-[150px] w-[260px] h-[260px] rounded-[28px] pointer-events-none z-0">
           <div className="absolute inset-0 rounded-[28px] bg-gradient-to-l from-[#4b2308]/90 to-[#8a3d11]/60 blur-[24px] opacity-96"></div>
           <div className="absolute inset-0 rounded-[28px] bg-gradient-to-l from-transparent via-[#FA6C25]/45 to-transparent blur-[80px] opacity-85"></div>
         </div>
 
-        {/* 1. Main Container: Responsive Width and Centering (About Section) */}
-        {/* Adjusted padding slightly for compactness while maintaining visual balance */}
         <div
           className="
             relative 
@@ -105,10 +92,8 @@ export default function Home() {
             z-10
           "
         >
-          {/* Top Outer Glow (Orange Glow at the top of the card) */}
           <div className="absolute inset-x-0 -top-10 h-24 bg-gradient-to-t from-transparent to-[#FA6C25]/40 blur-3xl pointer-events-none"></div>
 
-          {/* Inner Content Wrapper: Stack on Mobile, Flex on Desktop */}
           <div
             className="
               flex 
@@ -119,7 +104,6 @@ export default function Home() {
               relative z-20
             "
           >
-            {/* Left side - About Content (Takes full width on all screens) */}
             <div
               className="
                 w-full md:w-1/2 
@@ -163,14 +147,12 @@ export default function Home() {
               </motion.button>
             </div>
 
-            {/* Right side - Image (Moves to the top on mobile) */}
             <div
               className="
                 w-full md:w-1/2 
                 flex justify-center md:justify-start
               "
             >
-              {/* Responsive Image Container */}
               <motion.div
                 initial={{ opacity: 0, y: -20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -191,7 +173,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Subtle horizontal glow under the card (Re-positioned responsively) */}
           <div
             className="
               absolute 
@@ -209,9 +190,7 @@ export default function Home() {
         </div>
       </motion.div>
 
-      {/* ===== Latest Download & Latest Release Section ===== */}
       <section className="relative mt-20 w-[90%] max-w-[1100px] flex flex-col md:flex-row justify-between gap-10 text-left">
-        {/* Latest Download */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -234,7 +213,6 @@ export default function Home() {
           </button>
         </motion.div>
 
-        {/* Latest Release */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
